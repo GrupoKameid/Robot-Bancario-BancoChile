@@ -1,0 +1,82 @@
+
+# ==========================================
+# CREDENCIALES Y CONFIGURACION PRIVADA
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# XML de DTW con credenciales reales
+**/3.xml
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+secrets/
+
+# ==========================================
+# ENTORNO PYTHON
+# ==========================================
+
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# ARCHIVOS GENERADOS Y DATOS BANCARIOS
+# ==========================================
+
+output/
+logs/
+
+*.log
+*.mdb
+*.ldb
+
+# Cartolas originales
+**/cartolas/
+**/cartola_*.xls
+**/cartola_*.xlsx
+
+# CSV de intercambio y datos bancarios
+**/cartola.csv
+**/Estructura_SAP*.csv
+**/dtw_*_run_*.csv
+
+# ==========================================
+# PERFILES Y SESIONES DE NAVEGADOR
+# ==========================================
+
+chrome-profile/
+chrome-profile-*/
+user-data/
+browser-profile/
+
+# ==========================================
+# ARCHIVOS TEMPORALES DE DTW
+# ==========================================
+
+**/sap-dtw-job.txt
+**/sap-dtw-go-*.txt
+**/sap-dtw-ready-*.txt
+**/sap-dtw-result-*.txt
+**/sap-dtw-error-*.txt
+**/sap-dtw-baseline-*.txt
+**/dtw-processes-*.csv
+
+# ==========================================
+# WINDOWS
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
